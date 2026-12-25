@@ -42,6 +42,10 @@
  extern "C" {
 #endif
 
+#ifdef __ZEPHYR__
+#include <gd32_hal_device.h>
+#endif
+
 /* define GD32F30x */
 #if !defined (GD32F30X_HD) && !defined (GD32F30X_XD) && !defined (GD32F30X_CL)
   /* #define GD32F30X_HD */
