@@ -51,6 +51,13 @@ manufacturer version.
  Any contribution should follow the `How to submit code` using as premisses the
  [Zephyr Contribution Guidelines](https://docs.zephyrproject.org/latest/contribute/index.html).
 
+The `gd32vw55x` library uses the GD32VW55x MSDK 1.0.4 system and peripheral
+sources from GigaDevice's `hal_gigadevice_zephyr` revision
+`023a37b5a0c54e88440cc7d7584d192e1f47c95e`. Its `riscv/nmsis` directory
+contains the NMSIS core headers used by the system sources. Only the system,
+GPIO, RCU and USART sources are included; wireless libraries are not part of
+this module.
+
 # How to submit code
 
  - When submiting an updated firmware library version, it is important to make
